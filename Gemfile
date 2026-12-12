@@ -65,7 +65,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "reactionview", "~> 0.6.1"
+gem "reactionview", "~> 0.6.2"
 
 # Herb 0.11.2 is built against libprism 2.1.0 plus ruby/prism#4334. This is the
 # same ref ReActionView uses; a released Prism 2.1.0 lacks that fix.
